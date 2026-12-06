@@ -1,0 +1,6 @@
+name: astrbot_plugin_qqtoolkit
+display_name: QQ信息工具箱
+desc: QQ 信息工具箱：个人资料、群信息、群成员查询、Excel 导出、联系人推荐
+version: v1.0.0
+author: WolfeOvO
+repo: https://github.com/WolfeOvO/astrbot_plugin_qqtoolkit

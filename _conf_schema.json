@@ -1,0 +1,46 @@
+{
+  "export": {
+    "type": "object",
+    "description": "导出相关配置",
+    "properties": {
+      "excel_engine": {
+        "type": "string",
+        "default": "openpyxl",
+        "description": "Excel 引擎"
+      },
+      "max_sheet_name_len": {
+        "type": "integer",
+        "default": 30,
+        "description": "Sheet 名称最大长度"
+      },
+      "timestamp_fields": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": ["join_time", "last_sent_time", "title_expire_time", "shut_up_timestamp"],
+        "description": "需格式化的时间戳字段"
+      },
+      "char_clean_fields": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": ["nickname", "card", "title"],
+        "description": "需清理特殊字符的字段"
+      }
+    }
+  },
+  "info": {
+    "type": "object",
+    "description": "信息查询相关配置",
+    "properties": {
+      "max_stranger_cache": {
+        "type": "integer",
+        "default": 100,
+        "description": "陌生人信息缓存最大条数"
+      },
+      "stranger_cache_ttl": {
+        "type": "integer",
+        "default": 300,
+        "description": "陌生人信息缓存 TTL(秒)"
+      }
+    }
+  }
+}
